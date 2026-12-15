@@ -1,0 +1,11 @@
+{
+  "name": "trinity-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sitio web de Trinity Store",
+  "scripts": {
+    "check": "npm run check:encoding",
+    "check:encoding": "node scripts/check-encoding.js",
+    "hooks:install": "git config core.hooksPath .githooks"
+  }
+}
