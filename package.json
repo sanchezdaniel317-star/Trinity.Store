@@ -4,8 +4,9 @@
   "private": true,
   "description": "Sitio web de Trinity Store",
   "scripts": {
-    "check": "npm run check:encoding",
+    "check": "npm run check:encoding && npm run check:assets",
     "check:encoding": "node scripts/check-encoding.js",
+    "check:assets": "node scripts/check-assets.js",
     "hooks:install": "git config core.hooksPath .githooks"
   }
 }
